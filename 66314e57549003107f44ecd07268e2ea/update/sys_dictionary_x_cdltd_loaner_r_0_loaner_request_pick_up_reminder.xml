@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-23 03:58:47</sys_created_on>
-        <sys_id>4a77ed67cc1003107f44ad776c765292</sys_id>
         <sys_name>Pick up reminder</sys_name>
         <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">66314e57549003107f44ecd07268e2ea</sys_package>
         <sys_policy/>
